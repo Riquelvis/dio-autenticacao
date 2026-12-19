@@ -1,0 +1,13 @@
+horario_utc,servico,origem,conta,resultado
+2026-12-19T12:00:00Z,FTP,192.0.2.10,ftp-teste,falha
+2026-12-19T12:00:30Z,FTP,192.0.2.10,ftp-teste,falha
+2026-12-19T12:01:00Z,FTP,192.0.2.10,ftp-teste,falha
+2026-12-19T12:01:30Z,FTP,192.0.2.11,ftp-controle,falha
+2026-12-19T13:00:00Z,Web,198.51.100.20,web-teste,falha
+2026-12-19T13:00:30Z,Web,198.51.100.20,web-teste,falha
+2026-12-19T13:01:00Z,Web,198.51.100.20,web-teste,falha
+2026-12-19T13:02:00Z,Web,198.51.100.21,web-teste,sucesso
+2026-12-19T14:00:00Z,SMB,203.0.113.30,smb-a,falha
+2026-12-19T14:01:00Z,SMB,203.0.113.30,smb-b,falha
+2026-12-19T14:02:00Z,SMB,203.0.113.30,smb-b,falha
+2026-12-19T14:03:00Z,SMB,203.0.113.30,smb-c,falha
